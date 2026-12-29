@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.key
+*.pem
+output/
+case_files/
+models/
+training_data/
+.DS_Store
